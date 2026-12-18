@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Wholesale and retail wheat flour mills and authentic masalas — Suji/Rawa, Maida, Chakki Atta, Non-Wheat Flours, and Ground Spices."
+  />
+  <title>Sri Lakshmi Flour Mills &amp; Masala | Wholesale &amp; Retail</title>
+
+  <!-- Google Fonts: Cinzel & Cormorant Garamond for classic editorial headings, Plus Jakarta Sans for clean UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- 1. Navbar: Logo on Left, 3 Links (About, Products, Contact) on Right -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom">
+    <div class="container py-1">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <!-- Replace images/logo.png with your brand logo -->
+        <img
+          src="images/logo.png"
+          alt="Brand Logo"
+          class="brand-logo"
+          onerror="this.style.display='none'"
+        />
+        <span class="brand-name">SRI LAKSHMI FLOUR MILLS</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navLinks"
+        aria-controls="navLinks"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto gap-lg-4 text-uppercase fw-medium">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#products">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. Hero Banner -->
+  <header id="top" class="hero-banner d-flex align-items-center text-center text-white">
+    <div class="container">
+      <p class="hero-eyebrow mb-2">PURE &bull; FRESHLY MILLED &bull; AUTHENTIC</p>
+      <h1 class="hero-heading mb-3">WHOLESALE WHEAT FLOURS &amp; MASALAS</h1>
+      <p class="hero-subtext mx-auto mb-4">
+        From golden wheat grains to aromatic stone-ground spices — crafted with strict hygiene and
+        consistent quality for homes, bakeries, hotels, and distributors.
+      </p>
+      <a href="#products" class="btn btn-banner px-4 py-2 text-uppercase">Explore Our Products</a>
+    </div>
+  </header>
+
+  <!-- 3. Products Section (Editorial Style with Category Tabs & "Contact Us to Buy" Button) -->
+  <section id="products" class="py-5 bg-white">
+    <div class="container py-3">
+      <div class="text-center mb-4">
+        <h2 class="section-title">OUR WIDE RANGE OF PRODUCTS</h2>
+
+        <!-- Top-level Category Tabs (Separated by vertical dividers like screenshot 1) -->
+        <div class="category-bar d-flex flex-wrap justify-content-center align-items-center mt-3" role="tablist">
+          <button type="button" class="cat-btn active" data-category="all">ALL PRODUCTS</button>
+          <span class="cat-divider">|</span>
+          <button type="button" class="cat-btn" data-category="wheat">WHEAT FLOURS</button>
+          <span class="cat-divider">|</span>
+          <button type="button" class="cat-btn" data-category="non-wheat">NON-WHEAT FLOURS</button>
+          <span class="cat-divider">|</span>
+          <button type="button" class="cat-btn" data-category="masala">MASALAS &amp; SPICES</button>
+        </div>
+
+        <!-- Sub-category Filter Links -->
+        <div class="subcat-bar d-flex flex-wrap justify-content-center align-items-center mt-2">
+          <button type="button" class="subcat-btn active" data-subcat="all">ALL</button>
+          <span class="subcat-divider">|</span>
+          <button type="button" class="subcat-btn" data-subcat="suji">SUJI / RAWA</button>
+          <span class="subcat-divider">|</span>
+          <button type="button" class="subcat-btn" data-subcat="maida">MAIDA</button>
+          <span class="subcat-divider">|</span>
+          <button type="button" class="subcat-btn" data-subcat="atta">ATTA</button>
+          <span class="subcat-divider">|</span>
+          <button type="button" class="subcat-btn" data-subcat="gram">BESAN / NON-WHEAT</button>
+          <span class="subcat-divider">|</span>
+          <button type="button" class="subcat-btn" data-subcat="masala">PURE MASALAS</button>
+        </div>
+
+        <h3 id="activeCategoryLabel" class="active-sub-heading mt-4 mb-2">ALL PRODUCTS</h3>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div class="row g-4 mt-1" id="productGrid">
+        <!-- Product 1 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="wheat" data-subcat="suji">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/4a5d4e?text=PREMIUM+SUJI+BAG"
+                alt="Premium Suji"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">PREMIUM SUJI</h4>
+                <p class="product-pack text-muted small mb-3">Available in 1 kg, 5 kg, 25 kg &amp; 50 kg bags</p>
+              </div>
+             <a
+  href="https://wa.me/919741766962?text=hi"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="btn btn-buy w-100 select-product-btn"
+  data-product="Premium Suji"
+>
+  Contact Us to Buy
+</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="wheat" data-subcat="suji">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/2b344d?text=SUPER+VALUE+SUJI"
+                alt="Super Value Suji"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">SUPER VALUE SUJI</h4>
+                <p class="product-pack text-muted small mb-3">Available in 5 kg, 25 kg &amp; 50 kg wholesale bags</p>
+              </div>
+              <a
+  href="https://wa.me/919741766962?text=hi"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="btn btn-buy w-100 select-product-btn"
+  data-product="Premium Suji"
+>
+  Contact Us to Buy
+</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="wheat" data-subcat="suji">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/5c3228?text=CHIROTI+RAWA"
+                alt="Chiroti Rawa"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">CHIROTI RAWA</h4>
+                <p class="product-pack text-muted small mb-3">Fine-grade rawa for sweets, halwas &amp; bakeries</p>
+              </div>
+              <a
+  href="https://wa.me/919741766962?text=hi"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="btn btn-buy w-100 select-product-btn"
+  data-product="Premium Suji"
+>
+  Contact Us to Buy
+</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="wheat" data-subcat="maida">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/6b5d4d?text=SUPERFINE+MAIDA"
+                alt="Superfine Maida"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">SUPERFINE MAIDA</h4>
+                <p class="product-pack text-muted small mb-3">High-gluten refined flour for bakeries &amp; parottas</p>
+              </div>
+              <a
+  href="https://wa.me/919741766962?text=hi"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="btn btn-buy w-100 select-product-btn"
+  data-product="Superfine Maida"
+>
+  Contact Us to Buy
+</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="wheat" data-subcat="atta">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/7c5832?text=CHAKKI+FRESH+ATTA"
+                alt="Chakki Fresh Whole Wheat Atta"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">CHAKKI FRESH ATTA</h4>
+                <p class="product-pack text-muted small mb-3">100% whole wheat flour for soft rotis &amp; chapatis</p>
+              </div>
+              <a
+                href="https://wa.me/919741766962?text=hi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-buy w-100 select-product-btn"
+                data-product="Chakki Fresh Atta"
+              >
+                Contact Us to Buy
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="non-wheat" data-subcat="gram">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/947329?text=PURE+CHANA+BESAN"
+                alt="Pure Chana Besan"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">PURE CHANA BESAN</h4>
+                <p class="product-pack text-muted small mb-3">Stone-milled Bengal gram flour for snacks &amp; sweets</p>
+              </div>
+              <a
+                href="https://wa.me/919741766962?text=hi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-buy w-100 select-product-btn"
+                data-product="Pure Chana Besan"
+              >
+                Contact Us to Buy
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="masala" data-subcat="masala">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/9e3322?text=BYADAGI+CHILLI+POWDER"
+                alt="Red Chilli Powder"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">PURE RED CHILLI POWDER</h4>
+                <p class="product-pack text-muted small mb-3">Rich natural colour &amp; aroma; bulk &amp; retail packs</p>
+              </div>
+              <a
+                href="https://wa.me/919741766962?text=hi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-buy w-100 select-product-btn"
+                data-product="Pure Red Chilli Powder"
+              >
+                Contact Us to Buy
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="masala" data-subcat="masala">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/b8861e?text=SALEM+TURMERIC+POWDER"
+                alt="Turmeric Powder"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">PURE TURMERIC POWDER</h4>
+                <p class="product-pack text-muted small mb-3">High-curcumin finely ground haldi powder</p>
+              </div>
+              <a
+  href="https://wa.me/919741766962?text=hi"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="btn btn-buy w-100 select-product-btn"
+  data-product="Premium Suji"
+>
+  Contact Us to Buy
+</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="col-sm-6 col-lg-4 product-item" data-category="masala" data-subcat="masala">
+          <div class="product-card text-center h-100 d-flex flex-column">
+            <div class="product-img-wrap">
+              <img
+                src="https://placehold.co/420x460/f8f7f5/5b6331?text=CORIANDER+%26+GARAM+MASALA"
+                alt="Coriander & Garam Masala"
+                class="img-fluid product-img"
+              />
+            </div>
+            <div class="product-body flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="product-name">CORIANDER &amp; GARAM MASALA</h4>
+                <p class="product-pack text-muted small mb-3">Traditional roasted spice blends for authentic taste</p>
+              </div>
+              <a
+                href="https://wa.me/919741766962?text=hi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-buy w-100 select-product-btn"
+                data-product="Coriander & Garam Masala"
+              >
+                Contact Us to Buy
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. About Section -->
+  <section id="about" class="py-5 about-section">
+    <div class="container py-3">
+      <div class="row justify-content-center">
+        <div class="col-lg-9 text-center">
+          <h2 class="section-title mb-3">ABOUT OUR FLOUR MILL &amp; MASALA</h2>
+          <p class="text-secondary mb-3">
+            We are dedicated to supplying pure, hygienically processed wheat flours, non-wheat
+            flours, and traditional ground masalas. Every batch of grain and whole spice is
+            carefully cleaned, graded, and milled under strict quality checks to preserve natural
+            nutrition, texture, and aroma.
+          </p>
+          <p class="text-secondary mb-4">
+            Whether you are sourcing bulk 25 kg / 50 kg sacks for bakeries, hotels, and retail
+            distribution or everyday kitchen packs, we ensure consistent milling standards and
+            dependable supply.
+          </p>
+
+          <div class="row g-3 text-center mt-2">
+            <div class="col-md-4">
+              <div class="about-pill p-3 bg-white border">
+                <h3 class="h6 fw-bold text-uppercase mb-1">Carefully Cleaned Grains</h3>
+                <p class="small text-muted mb-0">Multi-stage cleaning &amp; sorting before milling</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="about-pill p-3 bg-white border">
+                <h3 class="h6 fw-bold text-uppercase mb-1">Authentic Pure Masalas</h3>
+                <p class="small text-muted mb-0">No artificial colours or fillers—pure whole spices</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="about-pill p-3 bg-white border">
+                <h3 class="h6 fw-bold text-uppercase mb-1">Wholesale &amp; Bulk Supply</h3>
+                <p class="small text-muted mb-0">Flexible pack sizes for trade &amp; commercial kitchens</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 6. Footer (Taupe/Brown Editorial Style matching Screenshot 2) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-start justify-content-between">
+        <!-- Left Column: Company Name, Address & Email -->
+        <div class="col-md-6">
+          <p class="mb-1 fw-medium">Sri Lakshmi Flour Mills &amp; Masala</p>
+          <p class="mb-1">No. 19, Industrial Main Road,</p>
+          <p class="mb-3">Bangalore - 560 020, Karnataka, India</p>
+          <a href="mailto:sales@yourflourmill.in" class="footer-email">
+            sales@yourflourmill.in
+          </a>
+        </div>
+
+        <!-- Right Column: Copyright & Privacy Policy -->
+        <div class="col-md-5 text-md-end">
+          <p class="mb-3">&copy; <span id="footerYear">2026</span> by Sri Lakshmi Flour Mills</p>
+          <a href="#privacyModal" data-bs-toggle="modal" class="footer-privacy">Privacy Policy</a>
+        </div>
+      </div>
+
+      <!-- Bottom Center Social Icons -->
+      <div class="d-flex justify-content-center gap-3 mt-4 pt-2">
+        <a href="#" class="social-badge social-ig" aria-label="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a href="#" class="social-badge social-fb" aria-label="Facebook">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="social-badge social-yt" aria-label="YouTube">
+          <i class="bi bi-youtube"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Green WhatsApp Button ("Questions ?") -->
+  <a
+    href="https://wa.me/919741766962?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20wheat%20flour%20and%20masala%20products."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+  >
+    <span>Questions ?</span>
+    <i class="bi bi-whatsapp fs-5"></i>
+  </a>
+
+  <!-- Simple Privacy Policy Modal -->
+  <div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-0">
+        <div class="modal-header">
+          <h5 class="modal-title" id="privacyModalLabel">Privacy Policy</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body small text-secondary">
+          We respect your privacy. Contact details submitted through this website are used solely to
+          respond to your wholesale or retail product inquiries and are never sold or shared with
+          third parties.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
